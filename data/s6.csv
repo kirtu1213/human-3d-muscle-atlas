@@ -1,0 +1,29 @@
+Outcome,Region,Muscle_Metric,N,Unit,Estimate,CI_low,CI_high,P_value,BH_q28
+Follow-up slow walking pace (baseline-adjusted),Posterior trunk,Volume decline (per 1 log%/yr),3241,pp,-0.0101,-0.314,0.2939,0.9483197078857134,0.9674451460795096
+Follow-up slow walking pace (baseline-adjusted),Posterior trunk,rFF increase (per 0.25 pp/yr),3241,pp,0.0734,-0.1191,0.2659,0.4549841878385359,0.5308148858116253
+Follow-up slow walking pace (baseline-adjusted),Abdominal core,Volume decline (per 1 log%/yr),3241,pp,0.0678,-0.0976,0.2332,0.4217668499776348,0.5271668537132302
+Follow-up slow walking pace (baseline-adjusted),Abdominal core,rFF increase (per 0.25 pp/yr),3241,pp,-0.0038,-0.1885,0.1808,0.9674451460795096,0.9674451460795096
+Follow-up slow walking pace (baseline-adjusted),Gluteal,Volume decline (per 1 log%/yr),3241,pp,0.5624,0.2495,0.8753,0.0004265311708712,0.0023885745568791
+Follow-up slow walking pace (baseline-adjusted),Gluteal,rFF increase (per 0.25 pp/yr),3241,pp,0.5528,0.3568,0.7488,3.241081807054481e-08,9.075029059752546e-07
+Follow-up slow walking pace (baseline-adjusted),Deep hip,Volume decline (per 1 log%/yr),3241,pp,0.3216,-0.0806,0.7238,0.1170503154064714,0.1820782684100666
+Follow-up slow walking pace (baseline-adjusted),Deep hip,rFF increase (per 0.25 pp/yr),3241,pp,0.4642,0.1176,0.8107,0.0086562053880411,0.0220339773513773
+Follow-up slow walking pace (baseline-adjusted),Anterior thigh,Volume decline (per 1 log%/yr),3241,pp,0.3131,0.0403,0.5858,0.0244821182378048,0.0527307162045027
+Follow-up slow walking pace (baseline-adjusted),Anterior thigh,rFF increase (per 0.25 pp/yr),3241,pp,0.1483,0.0393,0.2574,0.0076800998407067,0.0215042795539789
+Follow-up slow walking pace (baseline-adjusted),Medial thigh,Volume decline (per 1 log%/yr),3241,pp,0.2358,-0.0253,0.497,0.0767334661072664,0.1342835656877162
+Follow-up slow walking pace (baseline-adjusted),Medial thigh,rFF increase (per 0.25 pp/yr),3241,pp,0.1423,0.0426,0.242,0.0051353625256846,0.015976683413241
+Follow-up slow walking pace (baseline-adjusted),Posterior thigh,Volume decline (per 1 log%/yr),3241,pp,0.3132,0.0692,0.5572,0.0118830950944364,0.0277272218870184
+Follow-up slow walking pace (baseline-adjusted),Posterior thigh,rFF increase (per 0.25 pp/yr),3241,pp,0.1848,0.0569,0.3127,0.0046297802718655,0.015976683413241
+Change in maximum handgrip,Posterior trunk,Volume decline (per 1 log%/yr),3224,kg,-0.1222,-0.2365,-0.008,0.036026290984038,0.0672490765035376
+Change in maximum handgrip,Posterior trunk,rFF increase (per 0.25 pp/yr),3224,kg,-0.0202,-0.0837,0.0433,0.5335769474683674,0.5976061811645715
+Change in maximum handgrip,Abdominal core,Volume decline (per 1 log%/yr),3224,kg,-0.1168,-0.1848,-0.0488,0.0007632442643865,0.003561806567137
+Change in maximum handgrip,Abdominal core,rFF increase (per 0.25 pp/yr),3224,kg,-0.0532,-0.1221,0.0158,0.1310115016628812,0.1930695813979301
+Change in maximum handgrip,Gluteal,Volume decline (per 1 log%/yr),3224,kg,-0.2387,-0.3577,-0.1197,8.454113468882506e-05,0.0005917879428217
+Change in maximum handgrip,Gluteal,rFF increase (per 0.25 pp/yr),3224,kg,-0.0719,-0.1546,0.0108,0.0883016933018595,0.1454380830854156
+Change in maximum handgrip,Deep hip,Volume decline (per 1 log%/yr),3224,kg,-0.1619,-0.3127,-0.0111,0.0353965364396117,0.0672490765035376
+Change in maximum handgrip,Deep hip,rFF increase (per 0.25 pp/yr),3224,kg,-0.0856,-0.2341,0.0628,0.258187771757539,0.3614628804605546
+Change in maximum handgrip,Anterior thigh,Volume decline (per 1 log%/yr),3224,kg,-0.2258,-0.3259,-0.1257,9.870178923245254e-06,9.212166995028905e-05
+Change in maximum handgrip,Anterior thigh,rFF increase (per 0.25 pp/yr),3224,kg,-0.009,-0.0687,0.0507,0.7667278266486506,0.8257068902370083
+Change in maximum handgrip,Medial thigh,Volume decline (per 1 log%/yr),3224,kg,-0.1427,-0.2389,-0.0465,0.0036480673929401,0.0145922695717604
+Change in maximum handgrip,Medial thigh,rFF increase (per 0.25 pp/yr),3224,kg,-0.028,-0.0792,0.0231,0.2829541923428729,0.3772722564571638
+Change in maximum handgrip,Posterior thigh,Volume decline (per 1 log%/yr),3224,kg,-0.212,-0.2915,-0.1325,1.724059891565955e-07,2.413683848192337e-06
+Change in maximum handgrip,Posterior thigh,rFF increase (per 0.25 pp/yr),3224,kg,-0.0257,-0.0901,0.0386,0.4330299155501534,0.5271668537132302

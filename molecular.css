@@ -1,0 +1,88 @@
+.mol-page { display: grid; gap: 22px; min-width: 0; }
+.mol-title h2 { margin: .18em 0; }
+.mol-title > p:last-child, .mol-intro { color: var(--muted); line-height: 1.55; margin: 8px 0 0; max-width: 76ch; }
+.mol-panel { min-width: 0; overflow: hidden; }
+.mol-panel .panel-head h3 { margin: 3px 0 0; }
+.mol-panel .panel-head .eyebrow { margin-top: 0; }
+.mol-panel .panel-body { min-width: 0; }
+.mol-panel .controls, .mol-browse-mode { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px 18px; margin-bottom: 17px; }
+.mol-browse-mode { padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.mol-browse-mode > span { margin-left: auto; align-self: center; color: var(--muted); font-size: .85rem; }
+.mol-panel .field { min-width: 130px; max-width: 100%; display: grid; align-content: start; gap: 5px; }
+.mol-panel .field input, .mol-panel .field select { box-sizing: border-box; max-width: 100%; min-width: 0; }
+.mol-panel input[type=search] { width: 22ch; }
+.mol-panel :is(.mol-gen-filters, .mol-resource-search) .field:has(input[type=search]) { flex-basis: 240px; }
+.mol-panel :is(.mol-gen-filters, .mol-resource-search) input[type=search] { width: 100%; }
+.mol-panel .field span, .mol-checkbox { font-size: .83rem; }
+.mol-checkbox { display: flex; align-items: center; gap: 6px; padding: 8px 0; }
+.mol-checkbox input { accent-color: var(--volume); }
+.mol-panel .table-wrap { overflow-x: auto; max-width: 100%; }
+.mol-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; font-size: .83rem; }
+.mol-table th, .mol-table td { padding: 10px 12px; text-align: left; vertical-align: middle; }
+.mol-table thead th { background: #f3f6f7; font-weight: 650; }
+.mol-table tbody tr { border-bottom: 1px solid var(--line); }
+.mol-gen-results .mol-table td, .mol-assay-results .mol-table td:not(:first-child) { white-space: nowrap; }
+.mol-pagination { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 12px; font-size: .81rem; color: var(--muted); }
+.mol-pagination div, .mol-file-links, .mol-protein-examples, .mol-protein-suggestions { display: flex; gap: 5px; flex-wrap: wrap; }
+.mol-page button:not(.mol-matrix button), .mol-file-links a { background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 5px; font: inherit; padding: 5px 10px; cursor: pointer; }
+.mol-page button:hover:not(:disabled), .mol-file-links a:hover { border-color: var(--volume); }
+.mol-page button:disabled { opacity: .45; cursor: default; }
+.mol-page :is(button,input,select,summary,a):focus-visible { outline: 2px solid var(--volume); outline-offset: 2px; }
+.mol-panel .note { margin: 15px 0 0; color: var(--muted); }
+.mol-subtitle { margin: 3px 0 12px; font-weight: 600; font-size: .88rem; }
+.mol-allele-chart { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.mol-allele-chart svg + svg { border-left: 1px solid var(--line); }
+.mol-svg { width: 100%; height: auto; display: block; }
+.mol-svg text { font: 13px Arial, sans-serif; fill: #101820; }
+.mol-svg .mol-point-label { paint-order: stroke; stroke: white; stroke-width: 4px; stroke-linejoin: round; font-weight: 700; }
+.mol-grid { stroke: #dde2e5; stroke-width: .85; }
+.mol-axis { stroke: #141b20; stroke-width: 1; }
+.mol-zero { stroke: #66717a; stroke-dasharray: 3 3; }
+.mol-details { margin-top: 14px; }
+.mol-details summary { cursor: pointer; color: var(--volume); font-size: .86rem; font-weight: 600; }
+.mol-details[open] summary { margin-bottom: 12px; }
+.mol-matrix { width: 100%; border-spacing: 3px; margin: 0; text-align: left; table-layout: fixed; font-size: .86rem; min-width: 450px; }
+.mol-matrix caption { text-align: left; font-weight: 650; margin-bottom: 10px; }
+.mol-matrix th { padding: 8px; font-weight: 550; }
+.mol-matrix td { padding: 0; min-width: 60px; text-align: center; }
+.mol-matrix td button { cursor: pointer; width: 100%; display: block; padding: 10px 3px; border: 2px solid transparent; border-radius: 3px; font: inherit; font-variant-numeric: tabular-nums; color: #101820; }
+.mol-matrix td button[aria-pressed=true] { border-color: #273b49; }
+.mol-missing { background: #f4f5f6; }
+.mol-ldsc-key { display: inline-flex; align-items: center; gap: 7px; font-size: .82rem; align-self: center; }
+.mol-ramp { display: inline-block; width: 75px; height: 9px; background: linear-gradient(90deg,#78a9c3,#fafafa,#d0896f); }
+.mol-ramp.h2 { background: linear-gradient(90deg,#fafafa,#78a9c3); }
+.mol-readout { margin: 12px 0 0; font-size: .87rem; background: var(--surface,#f7f9fb); padding: 11px 13px; border-radius: 4px; line-height: 1.55; }
+.mol-clamp-layout { display: grid; grid-template-columns: minmax(0,2.35fr) minmax(175px,1fr); gap: 18px; align-items: center; margin-top: 18px; }
+.mol-clamp-aside { padding: 17px; background: var(--surface,#f7f9fb); border: 1px solid var(--line); border-radius: 8px; }
+.mol-clamp-aside input { width: 100% !important; }
+.mol-clamp-aside small { color: var(--muted); }
+.mol-clamp-plot svg { cursor: crosshair; }
+.mol-protein-readout { margin: 13px 0; font-size: .86rem; line-height: 1.5; }
+.mol-protein-name { font-size: 1.17rem; font-weight: 700; }
+.mol-protein-name small { font-size: .8rem; font-weight: 400; }
+.mol-protein-readout dl { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; margin: 7px 0 0; }
+.mol-protein-readout dd { font-variant-numeric: tabular-nums; margin: 0; font-weight: 650; }
+.mol-protein-examples, .mol-protein-suggestions { font-size: .75rem; margin-top: 6px; }
+.mol-protein-examples button[aria-pressed=true] { border-color: var(--rff); background: #fcf0eb; }
+.mol-source { display: block; color: var(--muted); margin-bottom: 4px; }
+.mol-resource-list .data-table td { white-space: normal; }
+.mol-resource-list .mol-file-links { flex-wrap: nowrap; }
+.mol-file-links a { text-decoration: none; font-weight: 600; font-size: .76rem; color: var(--volume); }
+.mol-page blockquote { border-left: 3px solid var(--volume); padding: 1px 0 1px 15px; margin: 0; font: 1.32rem/1.4 Georgia,serif; }
+@media(max-width:800px) {
+  .mol-allele-chart { grid-template-columns: 1fr; justify-items: start; }
+  .mol-allele-chart svg { max-width: 540px; }
+  .mol-allele-chart svg + svg { border-left: 0; }
+}
+@media(max-width:600px) {
+  .mol-clamp-layout { grid-template-columns: 1fr; }
+  .mol-clamp-aside { padding: 14px; }
+  .mol-clamp-plot { overflow-x: auto; }
+  .mol-clamp-plot svg { min-width: 390px; }
+  .mol-panel .controls { gap: 10px; }
+  .mol-panel .field { min-width: 0; flex: 1 1 145px; }
+  .mol-panel input[type=search] { width: 100%; }
+  .mol-browse-mode > span { margin-left: 0; }
+  .mol-table th, .mol-table td { padding: 7px 8px; }
+  .mol-resource-list .mol-table { min-width: 400px; }
+}
