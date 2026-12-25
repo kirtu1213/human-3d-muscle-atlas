@@ -68,7 +68,7 @@
 .mol-resource-list .data-table td { white-space: normal; }
 .mol-resource-list .mol-file-links { flex-wrap: nowrap; }
 .mol-file-links a { text-decoration: none; font-weight: 600; font-size: .76rem; color: var(--volume); }
-.mol-page blockquote { border-left: 3px solid var(--volume); padding: 1px 0 1px 15px; margin: 0; font: 1.32rem/1.4 Georgia,serif; }
+.mol-page blockquote { border: 1px solid var(--line); border-radius: 4px; background: #fafbfc; padding: 12px 15px; margin: 0; font: 500 .98rem/1.5 var(--sans); color: var(--ink); }
 @media(max-width:800px) {
   .mol-allele-chart { grid-template-columns: 1fr; justify-items: start; }
   .mol-allele-chart svg { max-width: 540px; }

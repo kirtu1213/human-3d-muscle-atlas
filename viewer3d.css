@@ -1,7 +1,7 @@
-.v3-panel{background:white;border:1px solid var(--line);border-radius:9px;overflow:hidden;margin-bottom:30px}
-.v3-head{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px 24px 16px}
+.v3-panel{background:white;border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-bottom:24px}
+.v3-head{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 20px 14px}
 .v3-head .eyebrow,.v3-head h2{margin:0}
-.v3-head h2{font:400 clamp(30px,3vw,44px)/1.09 var(--serif);letter-spacing:-.02em;margin-top:5px}
+.v3-head h2{font:650 clamp(20px,1.8vw,24px)/1.2 var(--sans);letter-spacing:-.02em;margin-top:2px}
 .v3-panel button{background:white;border:1px solid #c6d1d5;color:#223947;border-radius:4px;padding:6px 10px;font-weight:600;font-size:12px}
 .v3-panel button:hover,.v3-panel button[aria-pressed=true]{background:#e5eeeb;border-color:#879e93}
 .v3-panel .v3-compare{border-color:#345963;background:#264650;color:white}
@@ -14,8 +14,8 @@
 .v3-bones input{max-width:120px;height:31px;margin:0;accent-color:#3e6667;border:0;padding:0}
 .v3-workbench{display:grid;grid-template-columns:minmax(0,1fr) minmax(225px,25%);min-width:0}
 .v3-left{min-width:0;border-right:1px solid var(--line)}
-.v3-stage{height:clamp(418px,40vw,540px);position:relative;overflow:hidden;background:radial-gradient(ellipse 54% 65% at 50% 46%,#fff 2%,#f0f4f3 86%,#ebf0ef 100%)}
-.v3-stage.v3-split{background-image:radial-gradient(ellipse 26% 65% at 25% 46%,white,transparent),radial-gradient(ellipse 26% 65% at 75% 46%,white,transparent);background-color:#f0f4f3}
+.v3-stage{height:clamp(418px,40vw,540px);position:relative;overflow:hidden;background:#f4f6f7}
+.v3-stage.v3-split{background:#f4f6f7}
 .v3-split:before{content:"";position:absolute;top:9px;bottom:9px;left:50%;border-left:1px solid #cdd7d5;pointer-events:none}
 .v3-stage canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
 .v3-stage canvas:active{cursor:grabbing}
@@ -44,7 +44,7 @@
 .v3-select-muscle select{margin-top:2px;width:100%}
 .v3-meta{margin:10px 0 17px;line-height:1.4}
 .v3-stats{border-collapse:collapse;width:100%;font-size:12px;line-height:1.45;margin:10px 0}
-.v3-stats caption{text-align:left;font-size:10px;letter-spacing:.07em;text-transform:uppercase;font-weight:700;color:#47606a;padding-bottom:4px}
+.v3-stats caption{text-align:left;font-size:11px;letter-spacing:.01em;text-transform:none;font-weight:650;color:var(--muted);padding-bottom:4px}
 .v3-stats td,.v3-stats th{padding:5px 0;border-bottom:1px solid #e5e9ea}
 .v3-stats th{text-align:left;font-weight:450}
 .v3-stats td{text-align:right;padding-left:4px;font-weight:650;font-variant-numeric:tabular-nums}
