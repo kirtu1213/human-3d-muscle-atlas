@@ -8,20 +8,16 @@ Interactive web portal accompanying:
 
 - **Live interactive portal**: https://kirtu1213.github.io/human-3d-muscle-atlas/
 - **Resource scope**: 32 trunk, hip and thigh muscles across 94,121 UK Biobank adults (3,788 repeat pairs) and 24 anatomically matched domains in 14,817 Wuhan Union Hospital (WHUH) clinical patients (125 repeat pairs).
-- **Views included**:
-  1. **Atlas overview** — interactive WebGL 3D anatomical viewer (including synchronized aging vs. type 2 diabetes split view)
+- **Interactive views**:
+  1. **Atlas overview** — interactive WebGL 3D anatomical viewer truncated to the UK Biobank neck-to-knee field of view (including synchronized aging vs. type 2 diabetes split view)
   2. **Normative centiles** — sex- and age-specific UK Biobank reference curves (P10–P90 at 170 cm across ages 55–83 years)
   3. **Aging & disease** — cross-cohort aging, repeat-MRI trajectories, phenome-wide 202-disease risk, and cross-state cardiometabolic profiles
   4. **Genetics & eQTL** — 108 conditional GWAS signals, muscle eQTL colocalization, *NFIB*/*FGF9*/*TSPAN9* 32-muscle effects, PGS validation, and *HOX* enrichment
-  5. **Multi-omics & data** — 249 Nightingale NMR biomarkers, 2,922 Olink plasma proteins, external clamp insulin-resistance gradients, and downloadable aggregate JSON/CSV tables
+  5. **Multi-omics & data** — 249 Nightingale NMR biomarkers, 2,922 Olink plasma proteins, external clamp insulin-resistance gradients, and dataset metadata catalog
 
-## Data governance & privacy
+## Data & code availability during peer review
 
-This repository distributes **only aggregate, summary-level research tables** (`data/*.json`, `data/*.csv`) and the static browser application. No individual-level UK Biobank or WHUH imaging, clinical, or genetic data are included.
-
-## Analysis code availability
-
-The full analysis and figure-generation code repository is maintained privately during peer review and will be made publicly available on GitHub and archived on Zenodo with a persistent DOI upon publication.
+This repository hosts the interactive static browser portal using aggregate summary-level views only. **No individual-level UK Biobank or WHUH imaging, clinical, or genetic data are included.** Bulk CSV/JSON downloads of Supplementary Tables 1–20 and the full analysis code repository will open publicly (with a permanent Zenodo archive DOI) upon publication.
 
 ## Local preview
 
@@ -33,6 +29,6 @@ Then open `http://127.0.0.1:8000/` in a modern WebGL-enabled browser.
 
 ## Licenses
 
-- Aggregate research tables (`data/*`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- Aggregate research summaries: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - Adapted 3D anatomical geometry (`assets/atlas3d.*`): adapted from BodyParts3D 3.0, DBCLS under [CC BY-SA 2.1 Japan](https://creativecommons.org/licenses/by-sa/2.1/jp/)
 - Static web portal code: MIT License (see [LICENSE.md](LICENSE.md))
