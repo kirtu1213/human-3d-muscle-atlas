@@ -2,7 +2,7 @@
 
 Interactive web portal accompanying:
 
-> **Three-dimensional muscle MRI reveals distinct spatial signatures of aging and cardiometabolic disease**  
+> **Spatial remodeling of human skeletal muscle separates aging from cardiometabolic disease**  
 > Guilin Zhang, Yusheng Guo, Yangyang Yin, Jing Li, Yanjie Yang, Xiaona Fu, Yi Ren, Jie Lou, Yi Li, Weiwei Liu, Bingxin Gong, Zhefeng Wang, Chanyuan Liu, Feng Pan, Jijun Wu & Lian Yang*  
 > (*Correspondence: `yanglian@hust.edu.cn`)
 
